@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+{% block content %}
+<section class="card auth-card">
+    <h2>Acceso al sistema</h2>
+    <p>Ingrese usuario y contraseña para continuar.</p>
+    <form method="post" class="auth-form">
+        <label>Usuario
+            <input type="text" name="username" placeholder="admin" required>
+        </label>
+        <label>Contraseña
+            <input type="password" name="password" placeholder="********" required>
+        </label>
+        <div class="actions">
+            <button class="button" type="submit">Iniciar sesión</button>
+        </div>
+    </form>
+</section>
+{% endblock %}

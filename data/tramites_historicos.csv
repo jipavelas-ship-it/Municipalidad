@@ -1,0 +1,601 @@
+id_historico,tipo_tramite,area,documentos_completos,num_derivaciones,dias_transcurridos,carga_area,riesgo_retraso
+1,Certificado de zonificacion,Desarrollo economico,Si,3,12,Baja,Medio
+2,Solicitud de inspeccion municipal,Desarrollo economico,Si,5,19,Baja,Alto
+3,Licencia de funcionamiento,Desarrollo economico,Si,5,20,Media,Alto
+4,Solicitud de inspeccion municipal,Gestion ambiental,Si,4,14,Media,Alto
+5,Solicitud de inspeccion municipal,Urbanismo,Si,2,17,Baja,Medio
+6,Permiso de construccion,Desarrollo economico,Si,3,21,Alta,Alto
+7,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,4,21,Baja,Alto
+8,Registro de actividades comunales,Asesoria legal,Si,6,11,Baja,Bajo
+9,Permiso de construccion,Catastro,No,4,27,Baja,Alto
+10,Acceso a informacion publica,Catastro,Si,6,15,Alta,Alto
+11,Renovacion de licencia de funcionamiento,Catastro,Si,4,19,Baja,Medio
+12,Certificado de zonificacion,Asesoria legal,No,1,15,Baja,Alto
+13,Pago de arbitrios,Atencion al ciudadano,Si,5,14,Alta,Alto
+14,Pago de arbitrios,Seguridad ciudadana,Si,2,10,Baja,Bajo
+15,Renovacion de licencia de funcionamiento,Atencion al ciudadano,No,4,25,Alta,Alto
+16,Renovacion de licencia de funcionamiento,Seguridad ciudadana,Si,1,14,Alta,Medio
+17,Permiso de venta ambulante,Urbanismo,Si,4,18,Media,Medio
+18,Reclamo ciudadano,Gestion ambiental,No,1,13,Media,Alto
+19,Renovacion de licencia de funcionamiento,Atencion al ciudadano,No,3,19,Baja,Medio
+20,Permiso para evento,Mesa de partes,No,6,22,Baja,Alto
+21,Permiso de construccion,Atencion al ciudadano,No,5,24,Media,Alto
+22,Renovacion de licencia de funcionamiento,Gestion ambiental,No,5,15,Media,Alto
+23,Registro de actividades comunales,Atencion al ciudadano,Si,2,8,Alta,Bajo
+24,Solicitud de inspeccion municipal,Seguridad ciudadana,No,5,32,Alta,Alto
+25,Constancia de posesion,Atencion al ciudadano,Si,5,16,Media,Alto
+26,Permiso de venta ambulante,Catastro,No,4,27,Alta,Alto
+27,Permiso de construccion,Catastro,Si,3,23,Baja,Medio
+28,Certificado de residencia,Catastro,Si,6,6,Media,Bajo
+29,Licencia de funcionamiento,Asesoria legal,Si,2,17,Baja,Medio
+30,Certificado de residencia,Gestion ambiental,Si,5,9,Media,Bajo
+31,Permiso de venta ambulante,Urbanismo,Si,1,11,Media,Bajo
+32,Pago de arbitrios,Urbanismo,Si,6,4,Baja,Bajo
+33,Pago de arbitrios,Asesoria legal,No,1,12,Baja,Medio
+34,Permiso para evento,Obras privadas,Si,3,6,Media,Bajo
+35,Permiso para evento,Gestion ambiental,Si,6,9,Alta,Medio
+36,Constancia de posesion,Urbanismo,Si,2,11,Alta,Medio
+37,Pago de arbitrios,Mesa de partes,No,3,19,Alta,Alto
+38,Solicitud de inspeccion municipal,Gestion ambiental,Si,4,18,Baja,Alto
+39,Licencia de funcionamiento,Gestion ambiental,Si,3,17,Baja,Medio
+40,Renovacion de licencia de funcionamiento,Gestion ambiental,Si,5,12,Baja,Medio
+41,Autorizacion de anuncio publicitario,Desarrollo economico,Si,2,10,Media,Bajo
+42,Autorizacion de anuncio publicitario,Mesa de partes,Si,4,18,Media,Medio
+43,Reclamo ciudadano,Catastro,Si,3,10,Baja,Bajo
+44,Constancia de posesion,Atencion al ciudadano,Si,1,9,Baja,Bajo
+45,Permiso de construccion,Gestion ambiental,Si,3,20,Baja,Medio
+46,Permiso de construccion,Catastro,Si,2,23,Media,Medio
+47,Solicitud de inspeccion municipal,Atencion al ciudadano,Si,6,23,Media,Alto
+48,Certificado de zonificacion,Desarrollo economico,No,2,19,Baja,Alto
+49,Renovacion de licencia de funcionamiento,Obras privadas,Si,5,16,Baja,Medio
+50,Certificado de zonificacion,Atencion al ciudadano,Si,3,12,Alta,Alto
+51,Certificado de zonificacion,Urbanismo,No,1,20,Baja,Alto
+52,Reclamo ciudadano,Obras privadas,No,5,16,Media,Alto
+53,Permiso de construccion,Obras privadas,Si,3,17,Media,Medio
+54,Pago de arbitrios,Obras privadas,Si,3,6,Alta,Bajo
+55,Certificado de residencia,Catastro,Si,3,14,Alta,Medio
+56,Solicitud de inspeccion municipal,Obras privadas,No,2,22,Alta,Alto
+57,Constancia de posesion,Asesoria legal,No,4,20,Alta,Alto
+58,Pago de arbitrios,Mesa de partes,No,2,14,Baja,Medio
+59,Reclamo ciudadano,Catastro,Si,6,12,Baja,Medio
+60,Registro de actividades comunales,Desarrollo economico,No,3,19,Media,Alto
+61,Certificado de zonificacion,Gestion ambiental,Si,1,14,Baja,Medio
+62,Constancia de posesion,Atencion al ciudadano,Si,5,17,Media,Alto
+63,Autorizacion de anuncio publicitario,Gestion ambiental,Si,5,11,Baja,Bajo
+64,Licencia de funcionamiento,Gestion ambiental,No,5,22,Media,Alto
+65,Permiso de construccion,Asesoria legal,Si,6,28,Alta,Alto
+66,Certificado de zonificacion,Urbanismo,Si,6,14,Baja,Alto
+67,Pago de arbitrios,Urbanismo,Si,2,6,Media,Bajo
+68,Pago de arbitrios,Gestion ambiental,No,3,15,Baja,Medio
+69,Autorizacion de anuncio publicitario,Asesoria legal,Si,4,19,Media,Medio
+70,Permiso de venta ambulante,Obras privadas,Si,3,11,Media,Bajo
+71,Permiso de construccion,Catastro,Si,2,19,Alta,Alto
+72,Licencia de funcionamiento,Catastro,No,5,27,Alta,Alto
+73,Certificado de residencia,Urbanismo,Si,2,2,Baja,Bajo
+74,Permiso de venta ambulante,Desarrollo economico,No,2,20,Baja,Medio
+75,Licencia de funcionamiento,Gestion ambiental,Si,1,17,Media,Medio
+76,Certificado de zonificacion,Gestion ambiental,No,5,29,Media,Alto
+77,Pago de arbitrios,Gestion ambiental,Si,2,9,Media,Bajo
+78,Permiso para evento,Atencion al ciudadano,No,6,21,Baja,Alto
+79,Reclamo ciudadano,Seguridad ciudadana,Si,3,9,Baja,Bajo
+80,Acceso a informacion publica,Gestion ambiental,Si,2,8,Baja,Bajo
+81,Solicitud de inspeccion municipal,Catastro,Si,4,23,Media,Alto
+82,Licencia de funcionamiento,Catastro,No,4,26,Alta,Alto
+83,Licencia de funcionamiento,Asesoria legal,Si,4,27,Alta,Alto
+84,Permiso de venta ambulante,Catastro,Si,3,6,Media,Bajo
+85,Pago de arbitrios,Asesoria legal,Si,4,11,Media,Medio
+86,Autorizacion de anuncio publicitario,Gestion ambiental,Si,4,8,Media,Medio
+87,Certificado de zonificacion,Urbanismo,Si,4,18,Baja,Alto
+88,Acceso a informacion publica,Catastro,Si,3,16,Alta,Medio
+89,Permiso de venta ambulante,Urbanismo,Si,1,14,Media,Medio
+90,Licencia de funcionamiento,Asesoria legal,Si,1,12,Alta,Alto
+91,Certificado de residencia,Catastro,No,5,11,Baja,Medio
+92,Autorizacion de anuncio publicitario,Catastro,Si,3,15,Alta,Medio
+93,Autorizacion de anuncio publicitario,Desarrollo economico,No,2,17,Alta,Alto
+94,Reclamo ciudadano,Urbanismo,Si,6,8,Baja,Bajo
+95,Solicitud de inspeccion municipal,Atencion al ciudadano,No,5,27,Alta,Alto
+96,Certificado de zonificacion,Asesoria legal,Si,6,20,Media,Alto
+97,Permiso de construccion,Urbanismo,No,6,37,Alta,Alto
+98,Constancia de posesion,Gestion ambiental,No,3,22,Media,Alto
+99,Permiso para evento,Urbanismo,No,5,14,Baja,Alto
+100,Permiso para evento,Catastro,No,5,17,Media,Alto
+101,Permiso para evento,Asesoria legal,Si,2,9,Media,Bajo
+102,Acceso a informacion publica,Atencion al ciudadano,No,6,25,Alta,Alto
+103,Permiso de construccion,Catastro,No,4,30,Media,Alto
+104,Certificado de zonificacion,Seguridad ciudadana,Si,1,13,Baja,Medio
+105,Pago de arbitrios,Catastro,Si,5,15,Media,Medio
+106,Acceso a informacion publica,Urbanismo,No,5,21,Media,Alto
+107,Reclamo ciudadano,Catastro,Si,2,12,Media,Medio
+108,Permiso de venta ambulante,Obras privadas,Si,6,19,Media,Medio
+109,Reclamo ciudadano,Desarrollo economico,No,3,11,Baja,Medio
+110,Licencia de funcionamiento,Gestion ambiental,Si,1,22,Alta,Alto
+111,Solicitud de inspeccion municipal,Obras privadas,Si,4,17,Baja,Alto
+112,Reclamo ciudadano,Seguridad ciudadana,Si,3,4,Baja,Bajo
+113,Reclamo ciudadano,Seguridad ciudadana,Si,1,5,Media,Bajo
+114,Autorizacion de anuncio publicitario,Mesa de partes,Si,5,12,Alta,Alto
+115,Renovacion de licencia de funcionamiento,Urbanismo,Si,5,21,Baja,Medio
+116,Permiso para evento,Seguridad ciudadana,Si,5,20,Alta,Alto
+117,Licencia de funcionamiento,Desarrollo economico,No,2,22,Media,Alto
+118,Permiso de construccion,Obras privadas,Si,5,19,Baja,Alto
+119,Permiso para evento,Seguridad ciudadana,Si,2,9,Baja,Bajo
+120,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,2,20,Alta,Alto
+121,Permiso de construccion,Gestion ambiental,Si,2,19,Alta,Alto
+122,Licencia de funcionamiento,Obras privadas,No,5,21,Media,Alto
+123,Permiso para evento,Atencion al ciudadano,No,3,18,Media,Alto
+124,Permiso de construccion,Mesa de partes,No,6,23,Media,Alto
+125,Certificado de residencia,Mesa de partes,No,6,16,Alta,Alto
+126,Certificado de zonificacion,Seguridad ciudadana,No,2,29,Alta,Alto
+127,Permiso de construccion,Seguridad ciudadana,Si,3,16,Media,Medio
+128,Registro de actividades comunales,Obras privadas,Si,6,16,Media,Medio
+129,Licencia de funcionamiento,Seguridad ciudadana,Si,3,16,Media,Medio
+130,Registro de actividades comunales,Gestion ambiental,No,1,19,Media,Alto
+131,Pago de arbitrios,Mesa de partes,Si,3,9,Media,Bajo
+132,Certificado de zonificacion,Seguridad ciudadana,No,2,17,Baja,Alto
+133,Permiso para evento,Seguridad ciudadana,Si,6,10,Media,Medio
+134,Reclamo ciudadano,Gestion ambiental,Si,4,9,Baja,Bajo
+135,Permiso de construccion,Obras privadas,Si,6,23,Baja,Alto
+136,Registro de actividades comunales,Seguridad ciudadana,No,2,13,Media,Alto
+137,Certificado de residencia,Gestion ambiental,No,2,16,Alta,Alto
+138,Permiso de venta ambulante,Gestion ambiental,Si,1,10,Baja,Bajo
+139,Registro de actividades comunales,Seguridad ciudadana,No,4,20,Media,Alto
+140,Permiso de venta ambulante,Gestion ambiental,Si,3,15,Alta,Medio
+141,Pago de arbitrios,Catastro,No,4,21,Baja,Alto
+142,Pago de arbitrios,Obras privadas,Si,1,7,Baja,Bajo
+143,Registro de actividades comunales,Desarrollo economico,No,4,17,Baja,Alto
+144,Pago de arbitrios,Obras privadas,Si,3,8,Media,Bajo
+145,Certificado de zonificacion,Desarrollo economico,No,6,31,Alta,Alto
+146,Licencia de funcionamiento,Desarrollo economico,Si,6,19,Alta,Alto
+147,Permiso de construccion,Desarrollo economico,Si,6,16,Baja,Alto
+148,Acceso a informacion publica,Mesa de partes,Si,3,9,Media,Bajo
+149,Renovacion de licencia de funcionamiento,Urbanismo,Si,2,10,Baja,Bajo
+150,Autorizacion de anuncio publicitario,Urbanismo,Si,2,9,Media,Bajo
+151,Certificado de residencia,Seguridad ciudadana,Si,4,6,Baja,Bajo
+152,Reclamo ciudadano,Gestion ambiental,Si,4,16,Alta,Alto
+153,Permiso para evento,Atencion al ciudadano,Si,4,13,Alta,Alto
+154,Autorizacion de anuncio publicitario,Asesoria legal,Si,6,16,Baja,Medio
+155,Licencia de funcionamiento,Mesa de partes,No,6,23,Media,Alto
+156,Permiso de venta ambulante,Asesoria legal,Si,2,8,Media,Bajo
+157,Certificado de zonificacion,Desarrollo economico,No,6,25,Baja,Alto
+158,Acceso a informacion publica,Obras privadas,Si,3,12,Media,Medio
+159,Constancia de posesion,Catastro,Si,5,24,Alta,Alto
+160,Reclamo ciudadano,Obras privadas,Si,4,13,Alta,Alto
+161,Permiso para evento,Desarrollo economico,Si,2,17,Alta,Medio
+162,Acceso a informacion publica,Desarrollo economico,No,1,13,Baja,Medio
+163,Acceso a informacion publica,Atencion al ciudadano,Si,6,14,Alta,Alto
+164,Licencia de funcionamiento,Gestion ambiental,Si,5,15,Baja,Alto
+165,Solicitud de inspeccion municipal,Atencion al ciudadano,Si,1,12,Baja,Medio
+166,Reclamo ciudadano,Seguridad ciudadana,Si,2,11,Alta,Bajo
+167,Permiso para evento,Asesoria legal,Si,6,17,Media,Medio
+168,Autorizacion de anuncio publicitario,Obras privadas,No,6,25,Baja,Alto
+169,Reclamo ciudadano,Mesa de partes,No,2,12,Media,Alto
+170,Permiso de construccion,Asesoria legal,Si,6,24,Media,Alto
+171,Certificado de residencia,Desarrollo economico,No,4,18,Baja,Alto
+172,Licencia de funcionamiento,Mesa de partes,No,2,22,Alta,Alto
+173,Certificado de residencia,Catastro,No,2,11,Media,Medio
+174,Licencia de funcionamiento,Atencion al ciudadano,No,2,26,Alta,Alto
+175,Permiso de construccion,Mesa de partes,Si,3,24,Alta,Alto
+176,Acceso a informacion publica,Mesa de partes,Si,1,12,Baja,Bajo
+177,Renovacion de licencia de funcionamiento,Desarrollo economico,No,4,26,Media,Alto
+178,Permiso de construccion,Seguridad ciudadana,Si,5,26,Baja,Alto
+179,Permiso para evento,Mesa de partes,Si,4,17,Alta,Alto
+180,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,1,14,Media,Medio
+181,Permiso de construccion,Obras privadas,Si,6,24,Media,Alto
+182,Autorizacion de anuncio publicitario,Gestion ambiental,Si,5,9,Media,Medio
+183,Registro de actividades comunales,Gestion ambiental,No,2,14,Media,Alto
+184,Acceso a informacion publica,Seguridad ciudadana,Si,6,15,Baja,Medio
+185,Certificado de zonificacion,Atencion al ciudadano,Si,2,17,Media,Medio
+186,Permiso de construccion,Desarrollo economico,No,1,24,Media,Alto
+187,Renovacion de licencia de funcionamiento,Mesa de partes,Si,5,14,Media,Medio
+188,Acceso a informacion publica,Urbanismo,No,6,20,Baja,Alto
+189,Acceso a informacion publica,Desarrollo economico,Si,2,13,Baja,Bajo
+190,Certificado de residencia,Desarrollo economico,Si,5,11,Media,Bajo
+191,Certificado de residencia,Urbanismo,No,5,18,Media,Alto
+192,Certificado de zonificacion,Atencion al ciudadano,Si,3,14,Media,Medio
+193,Acceso a informacion publica,Asesoria legal,Si,2,12,Media,Medio
+194,Permiso de construccion,Obras privadas,No,1,27,Baja,Alto
+195,Pago de arbitrios,Urbanismo,Si,2,7,Media,Bajo
+196,Permiso de venta ambulante,Desarrollo economico,No,2,14,Baja,Medio
+197,Permiso de construccion,Atencion al ciudadano,Si,4,26,Media,Alto
+198,Reclamo ciudadano,Catastro,No,1,10,Media,Medio
+199,Certificado de zonificacion,Seguridad ciudadana,Si,3,16,Baja,Medio
+200,Autorizacion de anuncio publicitario,Mesa de partes,Si,3,13,Alta,Medio
+201,Reclamo ciudadano,Asesoria legal,Si,4,8,Media,Medio
+202,Pago de arbitrios,Gestion ambiental,No,5,14,Media,Alto
+203,Registro de actividades comunales,Mesa de partes,Si,4,20,Alta,Alto
+204,Autorizacion de anuncio publicitario,Urbanismo,No,4,19,Baja,Alto
+205,Constancia de posesion,Seguridad ciudadana,No,3,13,Baja,Alto
+206,Pago de arbitrios,Urbanismo,Si,4,13,Alta,Alto
+207,Permiso de venta ambulante,Obras privadas,Si,6,16,Baja,Medio
+208,Permiso de venta ambulante,Asesoria legal,Si,6,13,Alta,Alto
+209,Reclamo ciudadano,Catastro,Si,2,8,Alta,Bajo
+210,Permiso de venta ambulante,Seguridad ciudadana,Si,5,24,Alta,Alto
+211,Acceso a informacion publica,Asesoria legal,Si,1,10,Media,Bajo
+212,Permiso de venta ambulante,Atencion al ciudadano,Si,3,10,Media,Bajo
+213,Permiso para evento,Seguridad ciudadana,Si,3,8,Alta,Bajo
+214,Autorizacion de anuncio publicitario,Gestion ambiental,Si,5,11,Media,Medio
+215,Permiso de venta ambulante,Catastro,Si,4,10,Media,Medio
+216,Permiso de construccion,Asesoria legal,No,1,20,Media,Alto
+217,Certificado de residencia,Seguridad ciudadana,No,5,12,Media,Alto
+218,Reclamo ciudadano,Urbanismo,Si,3,4,Media,Bajo
+219,Permiso de venta ambulante,Asesoria legal,Si,1,12,Media,Medio
+220,Reclamo ciudadano,Atencion al ciudadano,No,6,18,Alta,Alto
+221,Certificado de zonificacion,Obras privadas,No,3,26,Alta,Alto
+222,Solicitud de inspeccion municipal,Desarrollo economico,Si,4,19,Media,Alto
+223,Certificado de zonificacion,Gestion ambiental,Si,6,16,Media,Alto
+224,Acceso a informacion publica,Atencion al ciudadano,Si,2,13,Media,Medio
+225,Certificado de residencia,Catastro,No,2,10,Baja,Bajo
+226,Permiso de venta ambulante,Gestion ambiental,No,5,20,Baja,Alto
+227,Autorizacion de anuncio publicitario,Urbanismo,Si,2,14,Alta,Medio
+228,Licencia de funcionamiento,Urbanismo,Si,6,22,Baja,Alto
+229,Reclamo ciudadano,Seguridad ciudadana,Si,2,11,Media,Bajo
+230,Registro de actividades comunales,Catastro,Si,5,20,Alta,Alto
+231,Renovacion de licencia de funcionamiento,Gestion ambiental,Si,2,15,Alta,Medio
+232,Licencia de funcionamiento,Seguridad ciudadana,No,5,26,Alta,Alto
+233,Permiso de venta ambulante,Obras privadas,Si,5,13,Baja,Medio
+234,Certificado de residencia,Seguridad ciudadana,No,1,15,Media,Medio
+235,Acceso a informacion publica,Catastro,Si,1,6,Media,Bajo
+236,Acceso a informacion publica,Desarrollo economico,No,6,13,Media,Alto
+237,Reclamo ciudadano,Seguridad ciudadana,No,2,23,Alta,Alto
+238,Licencia de funcionamiento,Desarrollo economico,Si,2,24,Alta,Alto
+239,Renovacion de licencia de funcionamiento,Urbanismo,Si,3,10,Baja,Bajo
+240,Licencia de funcionamiento,Catastro,Si,5,15,Media,Alto
+241,Autorizacion de anuncio publicitario,Gestion ambiental,Si,5,12,Media,Medio
+242,Pago de arbitrios,Mesa de partes,Si,2,4,Media,Bajo
+243,Certificado de zonificacion,Desarrollo economico,Si,3,18,Baja,Medio
+244,Renovacion de licencia de funcionamiento,Gestion ambiental,No,5,22,Media,Alto
+245,Certificado de zonificacion,Urbanismo,No,3,18,Media,Alto
+246,Acceso a informacion publica,Catastro,No,6,16,Baja,Alto
+247,Acceso a informacion publica,Gestion ambiental,Si,6,17,Baja,Medio
+248,Certificado de zonificacion,Obras privadas,No,1,20,Media,Alto
+249,Reclamo ciudadano,Catastro,Si,2,13,Alta,Medio
+250,Renovacion de licencia de funcionamiento,Urbanismo,No,5,19,Media,Alto
+251,Reclamo ciudadano,Asesoria legal,No,1,16,Alta,Alto
+252,Permiso de venta ambulante,Asesoria legal,Si,4,15,Media,Medio
+253,Constancia de posesion,Seguridad ciudadana,No,3,23,Alta,Alto
+254,Solicitud de inspeccion municipal,Urbanismo,Si,5,23,Alta,Alto
+255,Acceso a informacion publica,Desarrollo economico,Si,6,18,Baja,Medio
+256,Solicitud de inspeccion municipal,Urbanismo,Si,4,15,Media,Alto
+257,Autorizacion de anuncio publicitario,Urbanismo,Si,1,13,Baja,Bajo
+258,Acceso a informacion publica,Gestion ambiental,No,6,15,Baja,Alto
+259,Certificado de zonificacion,Seguridad ciudadana,Si,1,15,Baja,Medio
+260,Acceso a informacion publica,Urbanismo,No,1,18,Media,Alto
+261,Acceso a informacion publica,Seguridad ciudadana,No,5,20,Baja,Alto
+262,Certificado de zonificacion,Atencion al ciudadano,Si,1,12,Baja,Medio
+263,Permiso para evento,Gestion ambiental,Si,5,13,Baja,Medio
+264,Certificado de residencia,Atencion al ciudadano,No,4,11,Baja,Medio
+265,Constancia de posesion,Seguridad ciudadana,No,6,26,Alta,Alto
+266,Renovacion de licencia de funcionamiento,Gestion ambiental,Si,3,15,Alta,Medio
+267,Renovacion de licencia de funcionamiento,Catastro,Si,2,17,Alta,Medio
+268,Licencia de funcionamiento,Asesoria legal,Si,3,18,Media,Medio
+269,Constancia de posesion,Desarrollo economico,Si,4,25,Alta,Alto
+270,Permiso de venta ambulante,Urbanismo,No,1,19,Baja,Medio
+271,Permiso de construccion,Seguridad ciudadana,Si,5,28,Media,Alto
+272,Constancia de posesion,Obras privadas,Si,1,19,Alta,Alto
+273,Reclamo ciudadano,Obras privadas,Si,6,15,Baja,Medio
+274,Registro de actividades comunales,Desarrollo economico,Si,6,15,Alta,Alto
+275,Autorizacion de anuncio publicitario,Gestion ambiental,Si,6,11,Baja,Bajo
+276,Certificado de zonificacion,Asesoria legal,No,5,14,Baja,Alto
+277,Certificado de zonificacion,Atencion al ciudadano,Si,5,14,Media,Alto
+278,Certificado de zonificacion,Gestion ambiental,Si,3,16,Media,Medio
+279,Reclamo ciudadano,Seguridad ciudadana,Si,1,10,Baja,Bajo
+280,Permiso para evento,Seguridad ciudadana,Si,5,13,Baja,Medio
+281,Pago de arbitrios,Obras privadas,No,5,15,Media,Alto
+282,Permiso de construccion,Atencion al ciudadano,Si,2,19,Baja,Medio
+283,Pago de arbitrios,Urbanismo,Si,2,10,Alta,Bajo
+284,Permiso de venta ambulante,Obras privadas,Si,5,14,Media,Medio
+285,Licencia de funcionamiento,Desarrollo economico,No,5,22,Media,Alto
+286,Acceso a informacion publica,Mesa de partes,Si,4,16,Media,Medio
+287,Renovacion de licencia de funcionamiento,Mesa de partes,No,4,24,Baja,Alto
+288,Permiso de venta ambulante,Urbanismo,Si,4,16,Baja,Medio
+289,Acceso a informacion publica,Gestion ambiental,Si,4,17,Media,Medio
+290,Registro de actividades comunales,Desarrollo economico,Si,1,10,Media,Bajo
+291,Renovacion de licencia de funcionamiento,Asesoria legal,No,2,22,Media,Alto
+292,Licencia de funcionamiento,Mesa de partes,Si,6,22,Media,Alto
+293,Permiso para evento,Obras privadas,Si,5,12,Baja,Medio
+294,Pago de arbitrios,Atencion al ciudadano,Si,5,20,Alta,Alto
+295,Reclamo ciudadano,Seguridad ciudadana,No,3,11,Media,Medio
+296,Autorizacion de anuncio publicitario,Atencion al ciudadano,No,6,22,Alta,Alto
+297,Certificado de zonificacion,Catastro,No,5,31,Media,Alto
+298,Permiso de venta ambulante,Urbanismo,Si,6,9,Baja,Bajo
+299,Licencia de funcionamiento,Seguridad ciudadana,Si,2,13,Media,Medio
+300,Pago de arbitrios,Gestion ambiental,No,4,18,Alta,Alto
+301,Certificado de residencia,Gestion ambiental,Si,6,11,Media,Bajo
+302,Constancia de posesion,Seguridad ciudadana,No,3,19,Media,Alto
+303,Permiso para evento,Catastro,No,3,13,Media,Alto
+304,Permiso de venta ambulante,Atencion al ciudadano,No,6,20,Media,Alto
+305,Renovacion de licencia de funcionamiento,Atencion al ciudadano,Si,5,19,Media,Medio
+306,Registro de actividades comunales,Asesoria legal,No,2,17,Baja,Medio
+307,Permiso de construccion,Asesoria legal,No,6,28,Baja,Alto
+308,Registro de actividades comunales,Gestion ambiental,Si,5,8,Media,Medio
+309,Autorizacion de anuncio publicitario,Catastro,Si,6,14,Alta,Alto
+310,Permiso de construccion,Urbanismo,Si,4,18,Baja,Alto
+311,Renovacion de licencia de funcionamiento,Obras privadas,Si,4,15,Media,Medio
+312,Acceso a informacion publica,Atencion al ciudadano,Si,1,9,Media,Bajo
+313,Renovacion de licencia de funcionamiento,Mesa de partes,No,2,14,Media,Alto
+314,Registro de actividades comunales,Urbanismo,No,2,14,Alta,Alto
+315,Reclamo ciudadano,Desarrollo economico,No,3,19,Baja,Medio
+316,Permiso para evento,Obras privadas,No,4,13,Baja,Alto
+317,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,6,20,Baja,Alto
+318,Autorizacion de anuncio publicitario,Catastro,Si,6,22,Alta,Alto
+319,Permiso de construccion,Urbanismo,Si,2,26,Alta,Alto
+320,Certificado de residencia,Mesa de partes,Si,2,6,Media,Bajo
+321,Acceso a informacion publica,Atencion al ciudadano,Si,5,13,Baja,Medio
+322,Licencia de funcionamiento,Desarrollo economico,Si,2,18,Media,Medio
+323,Solicitud de inspeccion municipal,Atencion al ciudadano,No,6,29,Alta,Alto
+324,Certificado de residencia,Obras privadas,Si,4,11,Media,Bajo
+325,Solicitud de inspeccion municipal,Gestion ambiental,No,5,26,Alta,Alto
+326,Renovacion de licencia de funcionamiento,Seguridad ciudadana,Si,3,10,Baja,Bajo
+327,Licencia de funcionamiento,Gestion ambiental,No,2,16,Media,Alto
+328,Acceso a informacion publica,Gestion ambiental,Si,6,14,Baja,Medio
+329,Renovacion de licencia de funcionamiento,Seguridad ciudadana,No,4,26,Baja,Alto
+330,Licencia de funcionamiento,Gestion ambiental,Si,3,16,Media,Medio
+331,Reclamo ciudadano,Mesa de partes,No,5,16,Baja,Alto
+332,Renovacion de licencia de funcionamiento,Mesa de partes,No,1,23,Alta,Alto
+333,Pago de arbitrios,Obras privadas,No,6,22,Alta,Alto
+334,Registro de actividades comunales,Urbanismo,Si,6,19,Alta,Alto
+335,Permiso de construccion,Obras privadas,No,4,22,Media,Alto
+336,Reclamo ciudadano,Seguridad ciudadana,Si,5,12,Media,Medio
+337,Certificado de residencia,Seguridad ciudadana,Si,3,3,Baja,Bajo
+338,Licencia de funcionamiento,Urbanismo,Si,1,11,Baja,Bajo
+339,Permiso de construccion,Mesa de partes,Si,6,17,Media,Alto
+340,Solicitud de inspeccion municipal,Mesa de partes,Si,2,12,Media,Medio
+341,Constancia de posesion,Gestion ambiental,No,2,26,Alta,Alto
+342,Permiso de venta ambulante,Asesoria legal,Si,2,17,Alta,Medio
+343,Pago de arbitrios,Atencion al ciudadano,Si,5,14,Alta,Alto
+344,Permiso para evento,Mesa de partes,No,6,22,Media,Alto
+345,Pago de arbitrios,Obras privadas,Si,2,12,Alta,Medio
+346,Registro de actividades comunales,Catastro,Si,6,13,Baja,Medio
+347,Renovacion de licencia de funcionamiento,Urbanismo,No,5,22,Media,Alto
+348,Certificado de residencia,Asesoria legal,Si,4,11,Alta,Medio
+349,Licencia de funcionamiento,Atencion al ciudadano,Si,5,13,Media,Alto
+350,Permiso de venta ambulante,Gestion ambiental,Si,2,15,Alta,Medio
+351,Licencia de funcionamiento,Catastro,No,6,26,Baja,Alto
+352,Solicitud de inspeccion municipal,Catastro,Si,2,16,Media,Medio
+353,Pago de arbitrios,Seguridad ciudadana,Si,3,7,Media,Bajo
+354,Renovacion de licencia de funcionamiento,Seguridad ciudadana,Si,6,16,Media,Medio
+355,Acceso a informacion publica,Asesoria legal,Si,5,13,Alta,Alto
+356,Renovacion de licencia de funcionamiento,Urbanismo,Si,2,15,Media,Medio
+357,Autorizacion de anuncio publicitario,Catastro,Si,6,20,Alta,Alto
+358,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,6,22,Alta,Alto
+359,Permiso para evento,Obras privadas,No,5,15,Alta,Alto
+360,Registro de actividades comunales,Mesa de partes,No,4,13,Baja,Alto
+361,Licencia de funcionamiento,Catastro,Si,3,17,Baja,Medio
+362,Certificado de zonificacion,Seguridad ciudadana,Si,5,11,Media,Medio
+363,Renovacion de licencia de funcionamiento,Atencion al ciudadano,Si,3,15,Baja,Bajo
+364,Permiso de venta ambulante,Obras privadas,Si,1,9,Media,Bajo
+365,Certificado de residencia,Gestion ambiental,Si,3,8,Baja,Bajo
+366,Permiso de construccion,Asesoria legal,No,4,24,Media,Alto
+367,Certificado de zonificacion,Mesa de partes,Si,4,18,Media,Alto
+368,Certificado de zonificacion,Mesa de partes,No,1,24,Media,Alto
+369,Permiso de venta ambulante,Asesoria legal,Si,1,9,Alta,Bajo
+370,Certificado de residencia,Seguridad ciudadana,Si,1,6,Media,Bajo
+371,Renovacion de licencia de funcionamiento,Mesa de partes,Si,3,12,Baja,Bajo
+372,Autorizacion de anuncio publicitario,Obras privadas,No,6,21,Alta,Alto
+373,Certificado de residencia,Urbanismo,Si,5,5,Media,Bajo
+374,Renovacion de licencia de funcionamiento,Asesoria legal,Si,4,13,Baja,Medio
+375,Autorizacion de anuncio publicitario,Urbanismo,No,3,17,Baja,Medio
+376,Permiso para evento,Catastro,Si,4,12,Media,Medio
+377,Permiso de venta ambulante,Atencion al ciudadano,No,6,18,Baja,Alto
+378,Solicitud de inspeccion municipal,Obras privadas,No,3,16,Media,Alto
+379,Reclamo ciudadano,Seguridad ciudadana,Si,3,5,Baja,Bajo
+380,Constancia de posesion,Urbanismo,Si,5,10,Media,Medio
+381,Permiso de construccion,Asesoria legal,Si,5,24,Media,Alto
+382,Licencia de funcionamiento,Atencion al ciudadano,Si,1,18,Media,Medio
+383,Certificado de residencia,Gestion ambiental,Si,4,9,Baja,Bajo
+384,Reclamo ciudadano,Seguridad ciudadana,Si,2,10,Media,Bajo
+385,Reclamo ciudadano,Seguridad ciudadana,No,3,15,Baja,Medio
+386,Certificado de zonificacion,Seguridad ciudadana,Si,2,12,Media,Medio
+387,Reclamo ciudadano,Mesa de partes,No,3,20,Alta,Alto
+388,Acceso a informacion publica,Urbanismo,No,6,22,Alta,Alto
+389,Solicitud de inspeccion municipal,Catastro,Si,2,21,Alta,Alto
+390,Solicitud de inspeccion municipal,Seguridad ciudadana,No,2,22,Media,Alto
+391,Acceso a informacion publica,Desarrollo economico,No,2,18,Media,Alto
+392,Certificado de zonificacion,Gestion ambiental,Si,6,17,Media,Alto
+393,Permiso de venta ambulante,Atencion al ciudadano,No,1,25,Alta,Alto
+394,Constancia de posesion,Atencion al ciudadano,Si,6,18,Baja,Alto
+395,Permiso de construccion,Seguridad ciudadana,No,4,34,Media,Alto
+396,Renovacion de licencia de funcionamiento,Mesa de partes,No,3,24,Media,Alto
+397,Certificado de zonificacion,Desarrollo economico,Si,2,15,Media,Medio
+398,Constancia de posesion,Mesa de partes,Si,6,17,Media,Alto
+399,Permiso de venta ambulante,Urbanismo,Si,1,14,Baja,Bajo
+400,Solicitud de inspeccion municipal,Gestion ambiental,Si,6,22,Media,Alto
+401,Pago de arbitrios,Seguridad ciudadana,No,5,10,Media,Alto
+402,Permiso para evento,Desarrollo economico,Si,1,7,Baja,Bajo
+403,Acceso a informacion publica,Atencion al ciudadano,Si,2,11,Media,Bajo
+404,Permiso para evento,Desarrollo economico,Si,6,9,Media,Medio
+405,Licencia de funcionamiento,Desarrollo economico,Si,3,12,Media,Medio
+406,Solicitud de inspeccion municipal,Catastro,Si,5,24,Baja,Alto
+407,Permiso para evento,Catastro,No,6,18,Baja,Alto
+408,Solicitud de inspeccion municipal,Catastro,Si,4,17,Media,Alto
+409,Reclamo ciudadano,Desarrollo economico,Si,5,11,Baja,Bajo
+410,Permiso para evento,Desarrollo economico,Si,4,15,Media,Medio
+411,Pago de arbitrios,Urbanismo,Si,3,9,Media,Bajo
+412,Autorizacion de anuncio publicitario,Obras privadas,No,6,22,Alta,Alto
+413,Permiso de construccion,Catastro,Si,2,17,Media,Medio
+414,Renovacion de licencia de funcionamiento,Urbanismo,Si,2,15,Media,Medio
+415,Constancia de posesion,Seguridad ciudadana,Si,6,18,Alta,Alto
+416,Permiso para evento,Atencion al ciudadano,Si,3,9,Alta,Bajo
+417,Licencia de funcionamiento,Seguridad ciudadana,Si,4,27,Alta,Alto
+418,Certificado de zonificacion,Seguridad ciudadana,Si,4,16,Media,Alto
+419,Licencia de funcionamiento,Catastro,Si,3,14,Baja,Medio
+420,Constancia de posesion,Seguridad ciudadana,Si,4,14,Media,Alto
+421,Permiso de construccion,Atencion al ciudadano,No,3,23,Media,Alto
+422,Permiso para evento,Gestion ambiental,Si,4,11,Baja,Bajo
+423,Registro de actividades comunales,Mesa de partes,Si,3,11,Alta,Bajo
+424,Registro de actividades comunales,Desarrollo economico,No,2,18,Baja,Medio
+425,Autorizacion de anuncio publicitario,Urbanismo,Si,2,12,Alta,Medio
+426,Autorizacion de anuncio publicitario,Asesoria legal,Si,5,15,Media,Medio
+427,Reclamo ciudadano,Atencion al ciudadano,No,5,15,Alta,Alto
+428,Reclamo ciudadano,Obras privadas,No,2,13,Baja,Medio
+429,Permiso de venta ambulante,Urbanismo,Si,5,16,Media,Medio
+430,Permiso para evento,Desarrollo economico,Si,1,9,Media,Bajo
+431,Solicitud de inspeccion municipal,Asesoria legal,Si,4,13,Media,Alto
+432,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,6,18,Media,Alto
+433,Pago de arbitrios,Catastro,No,2,12,Media,Alto
+434,Acceso a informacion publica,Gestion ambiental,Si,5,14,Alta,Alto
+435,Permiso de construccion,Seguridad ciudadana,Si,2,15,Media,Medio
+436,Pago de arbitrios,Catastro,No,2,14,Alta,Alto
+437,Permiso de construccion,Asesoria legal,Si,3,17,Media,Medio
+438,Licencia de funcionamiento,Urbanismo,Si,6,17,Media,Alto
+439,Certificado de zonificacion,Desarrollo economico,No,1,15,Baja,Alto
+440,Autorizacion de anuncio publicitario,Catastro,Si,4,13,Baja,Medio
+441,Registro de actividades comunales,Urbanismo,No,4,15,Baja,Alto
+442,Permiso de construccion,Asesoria legal,Si,3,17,Baja,Medio
+443,Certificado de zonificacion,Obras privadas,Si,5,16,Baja,Alto
+444,Acceso a informacion publica,Catastro,Si,2,16,Alta,Medio
+445,Permiso de construccion,Desarrollo economico,Si,1,21,Media,Medio
+446,Acceso a informacion publica,Urbanismo,Si,2,7,Baja,Bajo
+447,Certificado de residencia,Gestion ambiental,Si,6,5,Media,Bajo
+448,Certificado de residencia,Gestion ambiental,Si,2,6,Media,Bajo
+449,Certificado de zonificacion,Mesa de partes,No,2,15,Media,Alto
+450,Permiso para evento,Desarrollo economico,Si,1,13,Alta,Medio
+451,Pago de arbitrios,Urbanismo,Si,6,10,Baja,Bajo
+452,Licencia de funcionamiento,Desarrollo economico,Si,2,10,Baja,Bajo
+453,Permiso de venta ambulante,Urbanismo,Si,6,16,Media,Medio
+454,Solicitud de inspeccion municipal,Urbanismo,Si,5,17,Media,Alto
+455,Permiso de construccion,Atencion al ciudadano,Si,2,23,Alta,Alto
+456,Acceso a informacion publica,Urbanismo,Si,6,10,Media,Medio
+457,Solicitud de inspeccion municipal,Urbanismo,No,2,19,Baja,Alto
+458,Permiso de construccion,Seguridad ciudadana,Si,1,17,Media,Medio
+459,Permiso de construccion,Mesa de partes,No,6,32,Baja,Alto
+460,Renovacion de licencia de funcionamiento,Atencion al ciudadano,Si,2,13,Media,Medio
+461,Solicitud de inspeccion municipal,Desarrollo economico,No,1,23,Media,Alto
+462,Renovacion de licencia de funcionamiento,Desarrollo economico,Si,5,20,Media,Medio
+463,Renovacion de licencia de funcionamiento,Asesoria legal,Si,5,14,Baja,Medio
+464,Permiso de venta ambulante,Desarrollo economico,No,6,22,Media,Alto
+465,Licencia de funcionamiento,Mesa de partes,No,1,22,Baja,Alto
+466,Pago de arbitrios,Obras privadas,Si,1,8,Media,Bajo
+467,Certificado de residencia,Asesoria legal,Si,6,8,Media,Bajo
+468,Acceso a informacion publica,Desarrollo economico,Si,1,14,Baja,Bajo
+469,Licencia de funcionamiento,Urbanismo,Si,4,19,Alta,Alto
+470,Renovacion de licencia de funcionamiento,Seguridad ciudadana,Si,2,13,Baja,Bajo
+471,Solicitud de inspeccion municipal,Catastro,Si,5,23,Alta,Alto
+472,Constancia de posesion,Mesa de partes,No,1,21,Baja,Alto
+473,Registro de actividades comunales,Mesa de partes,No,1,23,Alta,Alto
+474,Permiso de construccion,Catastro,Si,2,15,Media,Medio
+475,Constancia de posesion,Atencion al ciudadano,Si,2,21,Alta,Alto
+476,Solicitud de inspeccion municipal,Asesoria legal,Si,6,18,Baja,Alto
+477,Constancia de posesion,Urbanismo,Si,5,12,Baja,Alto
+478,Reclamo ciudadano,Atencion al ciudadano,No,4,18,Media,Alto
+479,Reclamo ciudadano,Catastro,Si,2,5,Baja,Bajo
+480,Constancia de posesion,Desarrollo economico,Si,4,14,Media,Alto
+481,Acceso a informacion publica,Catastro,Si,4,8,Baja,Bajo
+482,Constancia de posesion,Atencion al ciudadano,No,6,18,Media,Alto
+483,Permiso de construccion,Catastro,No,4,26,Media,Alto
+484,Licencia de funcionamiento,Urbanismo,No,5,20,Media,Alto
+485,Permiso de construccion,Obras privadas,Si,1,21,Alta,Alto
+486,Certificado de residencia,Urbanismo,Si,6,14,Alta,Medio
+487,Reclamo ciudadano,Desarrollo economico,Si,1,11,Baja,Bajo
+488,Permiso de venta ambulante,Obras privadas,Si,3,13,Baja,Bajo
+489,Licencia de funcionamiento,Obras privadas,No,4,28,Alta,Alto
+490,Certificado de zonificacion,Urbanismo,Si,2,18,Alta,Alto
+491,Permiso para evento,Obras privadas,Si,5,13,Media,Medio
+492,Pago de arbitrios,Gestion ambiental,Si,1,4,Baja,Bajo
+493,Pago de arbitrios,Catastro,Si,5,11,Baja,Bajo
+494,Pago de arbitrios,Asesoria legal,Si,4,13,Media,Medio
+495,Pago de arbitrios,Atencion al ciudadano,Si,3,2,Media,Bajo
+496,Permiso de venta ambulante,Atencion al ciudadano,Si,4,11,Media,Medio
+497,Permiso de construccion,Catastro,Si,3,15,Media,Medio
+498,Permiso de venta ambulante,Catastro,Si,4,10,Media,Medio
+499,Certificado de residencia,Asesoria legal,No,6,13,Media,Alto
+500,Autorizacion de anuncio publicitario,Obras privadas,Si,2,20,Alta,Medio
+501,Reclamo ciudadano,Obras privadas,Si,1,7,Baja,Bajo
+502,Licencia de funcionamiento,Gestion ambiental,Si,3,16,Alta,Alto
+503,Acceso a informacion publica,Obras privadas,No,3,15,Baja,Medio
+504,Solicitud de inspeccion municipal,Obras privadas,No,5,28,Alta,Alto
+505,Permiso de construccion,Asesoria legal,Si,2,26,Alta,Alto
+506,Certificado de zonificacion,Asesoria legal,Si,5,17,Media,Alto
+507,Certificado de zonificacion,Obras privadas,Si,6,14,Media,Alto
+508,Solicitud de inspeccion municipal,Mesa de partes,No,5,21,Media,Alto
+509,Acceso a informacion publica,Catastro,Si,1,12,Alta,Medio
+510,Solicitud de inspeccion municipal,Desarrollo economico,Si,3,13,Baja,Medio
+511,Registro de actividades comunales,Asesoria legal,Si,3,6,Baja,Bajo
+512,Acceso a informacion publica,Atencion al ciudadano,No,6,22,Baja,Alto
+513,Constancia de posesion,Urbanismo,Si,4,15,Media,Alto
+514,Registro de actividades comunales,Seguridad ciudadana,No,5,16,Media,Alto
+515,Permiso de construccion,Mesa de partes,Si,3,16,Baja,Medio
+516,Permiso de construccion,Asesoria legal,Si,4,21,Baja,Alto
+517,Permiso de construccion,Asesoria legal,Si,5,22,Alta,Alto
+518,Autorizacion de anuncio publicitario,Urbanismo,Si,1,10,Media,Bajo
+519,Pago de arbitrios,Gestion ambiental,No,6,13,Media,Alto
+520,Permiso de construccion,Mesa de partes,Si,5,22,Alta,Alto
+521,Licencia de funcionamiento,Urbanismo,Si,6,19,Media,Alto
+522,Permiso de construccion,Mesa de partes,Si,6,20,Baja,Alto
+523,Registro de actividades comunales,Desarrollo economico,Si,4,10,Media,Medio
+524,Certificado de zonificacion,Gestion ambiental,Si,3,18,Alta,Alto
+525,Permiso para evento,Mesa de partes,Si,4,14,Baja,Medio
+526,Licencia de funcionamiento,Obras privadas,No,6,26,Baja,Alto
+527,Permiso de venta ambulante,Catastro,Si,4,22,Alta,Alto
+528,Autorizacion de anuncio publicitario,Catastro,Si,1,7,Media,Bajo
+529,Renovacion de licencia de funcionamiento,Gestion ambiental,No,6,21,Alta,Alto
+530,Constancia de posesion,Catastro,No,2,17,Baja,Alto
+531,Pago de arbitrios,Catastro,No,6,12,Baja,Alto
+532,Permiso de construccion,Urbanismo,Si,5,24,Media,Alto
+533,Permiso para evento,Mesa de partes,No,5,18,Media,Alto
+534,Constancia de posesion,Obras privadas,Si,5,16,Alta,Alto
+535,Permiso de venta ambulante,Desarrollo economico,No,5,26,Alta,Alto
+536,Autorizacion de anuncio publicitario,Seguridad ciudadana,Si,3,13,Media,Medio
+537,Licencia de funcionamiento,Urbanismo,No,3,18,Media,Alto
+538,Permiso para evento,Atencion al ciudadano,No,1,14,Media,Alto
+539,Reclamo ciudadano,Seguridad ciudadana,No,6,14,Baja,Alto
+540,Solicitud de inspeccion municipal,Seguridad ciudadana,No,3,25,Baja,Alto
+541,Certificado de zonificacion,Desarrollo economico,Si,2,21,Alta,Alto
+542,Permiso de venta ambulante,Gestion ambiental,No,1,11,Media,Medio
+543,Reclamo ciudadano,Gestion ambiental,Si,5,9,Alta,Medio
+544,Registro de actividades comunales,Catastro,No,2,10,Baja,Medio
+545,Solicitud de inspeccion municipal,Catastro,Si,4,14,Media,Alto
+546,Certificado de residencia,Asesoria legal,Si,4,14,Baja,Medio
+547,Renovacion de licencia de funcionamiento,Asesoria legal,Si,3,10,Media,Bajo
+548,Reclamo ciudadano,Mesa de partes,Si,2,10,Alta,Bajo
+549,Certificado de zonificacion,Catastro,Si,3,18,Media,Medio
+550,Licencia de funcionamiento,Mesa de partes,Si,2,10,Media,Medio
+551,Certificado de residencia,Atencion al ciudadano,Si,3,6,Media,Bajo
+552,Pago de arbitrios,Urbanismo,No,4,19,Baja,Alto
+553,Registro de actividades comunales,Urbanismo,Si,1,10,Media,Bajo
+554,Renovacion de licencia de funcionamiento,Atencion al ciudadano,Si,1,14,Media,Medio
+555,Reclamo ciudadano,Asesoria legal,No,3,12,Media,Alto
+556,Constancia de posesion,Gestion ambiental,No,1,26,Alta,Alto
+557,Certificado de zonificacion,Obras privadas,No,6,23,Media,Alto
+558,Pago de arbitrios,Urbanismo,No,5,12,Media,Alto
+559,Certificado de zonificacion,Gestion ambiental,Si,4,24,Alta,Alto
+560,Registro de actividades comunales,Obras privadas,No,5,14,Baja,Alto
+561,Solicitud de inspeccion municipal,Atencion al ciudadano,No,5,27,Alta,Alto
+562,Certificado de residencia,Asesoria legal,Si,3,7,Media,Bajo
+563,Acceso a informacion publica,Atencion al ciudadano,Si,4,20,Alta,Alto
+564,Autorizacion de anuncio publicitario,Desarrollo economico,Si,2,13,Media,Medio
+565,Renovacion de licencia de funcionamiento,Atencion al ciudadano,Si,2,12,Baja,Bajo
+566,Acceso a informacion publica,Urbanismo,No,4,15,Baja,Alto
+567,Acceso a informacion publica,Obras privadas,Si,1,10,Baja,Bajo
+568,Certificado de residencia,Obras privadas,Si,2,3,Media,Bajo
+569,Constancia de posesion,Urbanismo,Si,4,19,Media,Alto
+570,Licencia de funcionamiento,Mesa de partes,Si,6,13,Media,Alto
+571,Permiso de venta ambulante,Gestion ambiental,Si,6,11,Baja,Bajo
+572,Solicitud de inspeccion municipal,Asesoria legal,Si,1,16,Media,Medio
+573,Constancia de posesion,Desarrollo economico,No,3,29,Alta,Alto
+574,Autorizacion de anuncio publicitario,Gestion ambiental,Si,6,20,Alta,Alto
+575,Permiso de venta ambulante,Catastro,Si,4,11,Baja,Bajo
+576,Certificado de residencia,Mesa de partes,Si,2,2,Baja,Bajo
+577,Pago de arbitrios,Atencion al ciudadano,No,5,11,Baja,Medio
+578,Certificado de zonificacion,Mesa de partes,Si,1,16,Media,Medio
+579,Permiso de construccion,Gestion ambiental,Si,6,18,Baja,Alto
+580,Pago de arbitrios,Desarrollo economico,Si,3,4,Media,Bajo
+581,Pago de arbitrios,Desarrollo economico,Si,5,4,Baja,Bajo
+582,Permiso para evento,Catastro,Si,3,12,Alta,Medio
+583,Solicitud de inspeccion municipal,Urbanismo,Si,1,15,Media,Medio
+584,Solicitud de inspeccion municipal,Seguridad ciudadana,Si,1,13,Baja,Medio
+585,Permiso de construccion,Seguridad ciudadana,Si,1,18,Alta,Alto
+586,Reclamo ciudadano,Catastro,Si,3,4,Baja,Bajo
+587,Permiso de construccion,Obras privadas,No,3,26,Media,Alto
+588,Solicitud de inspeccion municipal,Desarrollo economico,Si,1,14,Baja,Medio
+589,Certificado de zonificacion,Obras privadas,Si,4,19,Alta,Alto
+590,Registro de actividades comunales,Asesoria legal,Si,4,15,Media,Medio
+591,Registro de actividades comunales,Urbanismo,No,4,14,Alta,Alto
+592,Registro de actividades comunales,Obras privadas,Si,5,14,Media,Medio
+593,Autorizacion de anuncio publicitario,Urbanismo,No,5,19,Baja,Alto
+594,Permiso de construccion,Urbanismo,Si,1,20,Baja,Medio
+595,Licencia de funcionamiento,Gestion ambiental,No,5,24,Media,Alto
+596,Renovacion de licencia de funcionamiento,Gestion ambiental,No,5,21,Baja,Alto
+597,Certificado de zonificacion,Urbanismo,Si,5,14,Alta,Alto
+598,Renovacion de licencia de funcionamiento,Seguridad ciudadana,No,2,21,Baja,Medio
+599,Certificado de residencia,Asesoria legal,No,1,18,Media,Medio
+600,Pago de arbitrios,Urbanismo,No,1,12,Media,Alto

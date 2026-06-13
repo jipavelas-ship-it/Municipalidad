@@ -1,0 +1,174 @@
+{% extends "layout.html" %}
+{% block content %}
+<section class="card">
+    <div class="section-header">
+        <div>
+            <h2>Reportes de gestión</h2>
+            <p>Indicadores básicos para identificar carga de trabajo, riesgo y estado de expedientes.</p>
+        </div>
+        <a class="button" href="{{ url_for('export_reportes') }}">Exportar Excel</a>
+    </div>
+    <div class="kpi">
+        <div>
+            <span>Total de trámites</span>
+            <strong>{{ total }}</strong>
+        </div>
+    </div>
+</section>
+
+<section class="card">
+    <h2>¿Cómo funciona el modelo?</h2>
+    <p>El modelo de Machine Learning se entrena con un conjunto de datos simulados y variados que representan trámites municipales típicos. Para cada trámite, analiza:</p>
+    <ul>
+        <li>Tipo de trámite</li>
+        <li>Área responsable</li>
+        <li>Documentos completos</li>
+        <li>Número de derivaciones</li>
+        <li>Días transcurridos</li>
+        <li>Carga del área</li>
+    </ul>
+    <p>Con estos datos, el algoritmo clasifica el riesgo de retraso en <strong>Bajo</strong>, <strong>Medio</strong> o <strong>Alto</strong>. Esta predicción ayuda a priorizar los expedientes más críticos y mejorar la gestión administrativa.</p>
+</section>
+
+<section class="report-grid">
+    <div class="card">
+        <h3>Trámites por riesgo</h3>
+        <table>
+            {% for r in por_riesgo %}
+            <tr><td>{{ r.riesgo_retraso }}</td><td>{{ r.total }}</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+    <div class="card">
+        <h3>Trámites por estado</h3>
+        <table>
+            {% for e in por_estado %}
+            <tr><td>{{ e.estado }}</td><td>{{ e.total }}</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+    <div class="card">
+        <h3>Trámites por área</h3>
+        <table>
+            {% for a in por_area %}
+            <tr><td>{{ a.area }}</td><td>{{ a.total }}</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+</section>
+
+<section class="card">
+    <div class="section-header">
+        <div>
+            <h2>Visualización de datos</h2>
+            <p>Gráficos que muestran los principales indicadores de riesgos, estados y carga por área.</p>
+        </div>
+    </div>
+    <div class="report-grid">
+        <div class="card chart-card">
+            <h3>Riesgo de retraso</h3>
+            <canvas id="riesgoChart"></canvas>
+        </div>
+        <div class="card chart-card">
+            <h3>Trámites por estado</h3>
+            <canvas id="estadoChart"></canvas>
+        </div>
+        <div class="card chart-card">
+            <h3>Trámites por área</h3>
+            <canvas id="areaChart"></canvas>
+        </div>
+    </div>
+</section>
+
+<section class="card">
+    <h2>Top trámites críticos</h2>
+    {% if criticos %}
+    <table>
+        <thead>
+            <tr>
+                <th>Código</th>
+                <th>Ciudadano</th>
+                <th>Tipo</th>
+                <th>Área</th>
+                <th>Probabilidad</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+        {% for c in criticos %}
+            <tr>
+                <td><a href="{{ url_for('detalle_tramite', tramite_id=c.id) }}">{{ c.codigo }}</a></td>
+                <td>{{ c.nombres }}</td>
+                <td>{{ c.tipo_tramite }}</td>
+                <td>{{ c.area }}</td>
+                <td>{{ '%.2f'|format(c.probabilidad * 100) }}%</td>
+                <td>{{ c.estado }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+        <p>No hay trámites críticos registrados.</p>
+    {% endif %}
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const riesgoChart = new Chart(document.getElementById('riesgoChart'), {
+        type: 'doughnut',
+        data: {
+            labels: {{ riesgo_labels|tojson }},
+            datasets: [{
+                label: 'Riesgo',
+                data: {{ riesgo_values|tojson }},
+                backgroundColor: ['#ef4444', '#f59e0b', '#10b981'],
+            }],
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { position: 'bottom' }
+            }
+        }
+    });
+
+    const estadoChart = new Chart(document.getElementById('estadoChart'), {
+        type: 'bar',
+        data: {
+            labels: {{ estado_labels|tojson }},
+            datasets: [{
+                label: 'Cantidad de trámites',
+                data: {{ estado_values|tojson }},
+                backgroundColor: '#2563eb',
+            }],
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false }
+            }
+        }
+    });
+
+    const areaChart = new Chart(document.getElementById('areaChart'), {
+        type: 'bar',
+        data: {
+            labels: {{ area_labels|tojson }},
+            datasets: [{
+                label: 'Trámites',
+                data: {{ area_values|tojson }},
+                backgroundColor: '#0ea5e9',
+            }],
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false }
+            },
+            scales: {
+                x: { ticks: { autoSkip: false } }
+            }
+        }
+    });
+</script>
+{% endblock %}
